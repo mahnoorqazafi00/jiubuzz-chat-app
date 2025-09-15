@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JiuBuzz - Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>JiuBuzz</h1>
+      <input type="text" id="searchBar" placeholder="Search or start new chat...">
+    </header>
+
+    <nav id="tabs">
+      <button onclick="showTab('chats')">Chats</button>
+      <button onclick="showTab('stories')">Stories</button>
+      <button onclick="showTab('reels')">Reels</button>
+      <button onclick="showTab('posts')">Posts</button>
+      <button onclick="showTab('calls')">Calls</button>
+      <button onclick="showTab('settings')">Settings</button>
+    </nav>
+
+    <main>
+      <section id="chats" class="tab active">
+        <aside id="sidebar">
+          <ul id="contactList"></ul>
+        </aside>
+        <section id="chatArea">
+          <div id="chatHeader"></div>
+          <div id="messages"></div>
+          <div id="composer">
+            <input type="text" id="messageInput" placeholder="Type a message...">
+            <button id="emojiBtn">😊</button>
+            <button id="attachBtn">📎</button>
+            <button id="cameraBtn">📷</button>
+            <button id="recordBtn">🎤</button>
+            <button id="sendBtn">Send</button>
+          </div>
+        </section>
+      </section>
+
+      <section id="stories" class="tab">Stories feature coming soon...</section>
+      <section id="reels" class="tab">Reels feature coming soon...</section>
+      <section id="posts" class="tab">Posts feed coming soon...</section>
+      <section id="calls" class="tab">Call logs will appear here...</section>
+      <section id="settings" class="tab">
+        <h2>Settings</h2>
+        <label>Dark/Light Mode <button id="themeToggle">Toggle</button></label>
+        <br>
+        <label>Wallpaper URL <input type="text" id="wallpaperInput"></label>
+        <button id="saveWallpaper">Save</button>
+        <br>
+        <label>Profile Bio <input type="text" id="bioInput"></label>
+        <button id="saveBio">Save Bio</button>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
